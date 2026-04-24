@@ -1,0 +1,11 @@
+{
+  "background_color": "#7A0E0E",
+  "background_image": "dark.png",
+  "text_color": "#FFFFFF",
+  "font_family": "Arial Black",
+  "font_size_pt": 40,
+  "bold": true,
+  "text_alignment": "CENTER",
+  "aspect_ratio": "16:9",
+  "padding_pt": 36
+}
